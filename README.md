@@ -1,2 +1,2 @@
 # rclone-gdrive
-dummy page for google cloud project
+dummy page for google cloud project (personal google drive sync)
